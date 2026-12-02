@@ -232,6 +232,9 @@ footer .cat-dl{font-weight:600;color:#ffd21f}
 
 
 /* chat */
+.wa-float{position:fixed;left:18px;bottom:18px;z-index:50;width:58px;height:58px;border-radius:50%;background:#25D366;border:3px solid var(--ink);display:flex;align-items:center;justify-content:center;box-shadow:4px 4px 0 var(--ink)}
+.wa-float:hover,.wa-float:focus-visible{background:#1ebe5a}
+.wa-float svg{width:32px;height:32px}
 .chat-btn{position:fixed;right:18px;bottom:18px;z-index:50;display:flex;align-items:center;gap:10px;background:var(--yellow);color:var(--ink);border:3px solid var(--ink);padding:12px 20px 12px 16px;font-family:var(--display);font-weight:800;font-size:22px;letter-spacing:.05em;text-transform:uppercase;cursor:pointer;box-shadow:5px 5px 0 var(--ink)}
 .chat-btn:hover{background:var(--white)}
 .chat-btn svg{width:26px;height:26px;flex:none}
@@ -406,13 +409,13 @@ footer .cat-dl{font-weight:600;color:#ffd21f}
         <p>Elegí según para qué lo vas a usar y entrá para ver los modelos.</p>
       </div>
       <div class="types">
-        <a class="type" href="/productos/" data-filter-cat="industria"><div class="ph"><img src="img/m70-131.jpg" alt="Industria ARSEG" loading="lazy" width="900" height="675"></div><div class="lbl">Industria <span>→</span></div></a>
-        <a class="type" href="/productos/" data-filter-cat="logistica"><div class="ph"><img src="img/m71-131.jpg" alt="Logística y depósito ARSEG" loading="lazy" width="900" height="675"></div><div class="lbl">Logística y depósito <span>→</span></div></a>
-        <a class="type" href="/productos/" data-filter-cat="mineria"><div class="ph"><img src="img/minero-negro.jpg" alt="Minería ARSEG" loading="lazy" width="900" height="675"></div><div class="lbl">Minería <span>→</span></div></a>
-        <a class="type" href="/productos/" data-filter-cat="seguridad"><div class="ph"><img src="img/tactico.jpg" alt="Seguridad privada ARSEG" loading="lazy" width="900" height="675"></div><div class="lbl">Seguridad privada <span>→</span></div></a>
-        <a class="type" href="/productos/" data-filter-cat="casual"><div class="ph"><img src="img/todoterreno.jpg" alt="Casual ARSEG" loading="lazy" width="900" height="675"></div><div class="lbl">Casual <span>→</span></div></a>
-        <a class="type" href="/productos/" data-filter-cat="construccion"><div class="ph"><img src="img/m10-131.jpg" alt="Construcción ARSEG" loading="lazy" width="900" height="675"></div><div class="lbl">Construcción <span>→</span></div></a>
-        <a class="type" href="/productos/" data-filter-cat="petrolera"><div class="ph"><img src="img/botapetrolera.jpg" alt="Petrolera ARSEG" loading="lazy" width="900" height="675"></div><div class="lbl">Petrolera <span>→</span></div></a>
+        <a class="type" href="/calzado-seguridad-industria/"><div class="ph"><img src="img/m70-131.jpg" alt="Industria ARSEG" loading="lazy" width="900" height="675"></div><div class="lbl">Industria <span>→</span></div></a>
+        <a class="type" href="/calzado-seguridad-logistica/"><div class="ph"><img src="img/m71-131.jpg" alt="Logística y depósito ARSEG" loading="lazy" width="900" height="675"></div><div class="lbl">Logística y depósito <span>→</span></div></a>
+        <a class="type" href="/calzado-seguridad-mineria/"><div class="ph"><img src="img/minero-negro.jpg" alt="Minería ARSEG" loading="lazy" width="900" height="675"></div><div class="lbl">Minería <span>→</span></div></a>
+        <a class="type" href="/calzado-seguridad-privada/"><div class="ph"><img src="img/tactico.jpg" alt="Seguridad privada ARSEG" loading="lazy" width="900" height="675"></div><div class="lbl">Seguridad privada <span>→</span></div></a>
+        <a class="type" href="/calzado-seguridad-casual/"><div class="ph"><img src="img/todoterreno.jpg" alt="Casual ARSEG" loading="lazy" width="900" height="675"></div><div class="lbl">Casual <span>→</span></div></a>
+        <a class="type" href="/calzado-seguridad-construccion/"><div class="ph"><img src="img/m10-131.jpg" alt="Construcción ARSEG" loading="lazy" width="900" height="675"></div><div class="lbl">Construcción <span>→</span></div></a>
+        <a class="type" href="/calzado-seguridad-petroleras/"><div class="ph"><img src="img/botapetrolera.jpg" alt="Petrolera ARSEG" loading="lazy" width="900" height="675"></div><div class="lbl">Petrolera <span>→</span></div></a>
       </div>
     </div>
   </section>
@@ -527,6 +530,15 @@ footer .cat-dl{font-weight:600;color:#ffd21f}
 </div>
 
 <!-- CONTACTO -->
+<div class="page" id="pg-rubro">
+  <div class="pagehead"><div class="wrap"><h1 class="page-title" id="rubro-h1"></h1><p id="rubro-intro"></p></div></div>
+  <section style="padding-top:44px"><div class="wrap">
+    <div class="grid" id="rubro-lista"></div>
+    <div class="cta" style="margin-top:34px;display:flex;gap:12px;flex-wrap:wrap"><a class="btn primary" href="/cotizacion/">Armá tu cotización</a><a class="btn outline" href="/productos/">Ver todos los productos</a></div>
+    <div class="more"><h2>Otros rubros</h2><div class="tags" id="rubro-otros"></div></div>
+  </div></section>
+</div>
+
 <div class="page" id="pg-certificados">
   <div class="pagehead">
     <div class="wrap">
@@ -576,6 +588,7 @@ footer .cat-dl{font-weight:600;color:#ffd21f}
   </div>
 </footer>
 
+<a class="wa-float" href="https://wa.me/5491153858131?text=Hola%2C%20quiero%20consultar%20por%20calzado%20de%20seguridad." target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3.5A12.5 12.5 0 0 0 5.3 22.3L3.5 28.5l6.4-1.7A12.5 12.5 0 1 0 16 3.5zm0 2.3a10.2 10.2 0 1 1-5.2 19l-.4-.2-3.8 1 1-3.7-.3-.4A10.2 10.2 0 0 1 16 5.8z"/><path fill="#fff" d="M12.2 9.6c-.3 0-.7.1-1 .5-.4.4-1.3 1.3-1.3 3.1s1.3 3.6 1.5 3.9c.2.2 2.6 4.1 6.4 5.6 3.2 1.2 3.8 1 4.5.9.7-.1 2.2-.9 2.5-1.8.3-.9.3-1.6.2-1.8-.1-.2-.4-.3-.8-.5l-2.3-1.1c-.3-.1-.6-.2-.8.2l-1 1.2c-.2.2-.4.3-.8.1-.4-.2-1.5-.6-2.9-1.8-1.1-1-1.800-2.200-2-2.500-.2-.4 0-.6.2-.8l.6-.7c.2-.2.2-.4.4-.6.1-.3.1-.5 0-.7l-1-2.400c-.2-.6-.5-.6-.7-.6z"/></svg></a>
 <button type="button" class="chat-btn" id="chatOpen" aria-label="Chateá con nosotros" aria-expanded="false" aria-controls="chat">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4z"/></svg>
   <span>Chateá con nosotros</span>
@@ -630,6 +643,25 @@ P.forEach(function(p){
   p.colList = CL[p.id] || (p.colores ? ['Negro','Marrón','Blanco'] : []);
   p.talles = p.id==='bota-petrolera' ? 'Poliuretano: 37 al 46 · Goma: 35 al 47' : (/^(30|31|60|70|71)-131$/.test(p.id) ? '37 al 46' : '35 al 47');
 });
+var RUBROS = {
+  industria:{titulo:'Calzado de seguridad para industria', slug:'calzado-seguridad-industria', nombre:'Industria', intro:'Calzado de seguridad para plantas y talleres industriales. Botines y zapatos con puntera de acero o PVC y forro y plantilla antimicóticos, fabricados en Argentina y vendidos por cantidad.', desc:'Calzado de seguridad para industria: botines y zapatos con puntera de acero o PVC, fabricados en Argentina. Venta por cantidad a empresas, directo de fábrica.'},
+  logistica:{titulo:'Calzado de seguridad para logística y depósito', slug:'calzado-seguridad-logistica', nombre:'Logística y depósito', intro:'Zapatos y botines de seguridad para depósitos, centros de distribución y logística, con puntera de acero o PVC y forro y plantilla antimicóticos.', desc:'Calzado de seguridad para logística y depósitos: zapatos y botines con puntera de acero o PVC. Fabricación argentina y venta por cantidad.'},
+  mineria:{titulo:'Calzado de seguridad para minería', slug:'calzado-seguridad-mineria', nombre:'Minería', intro:'Botín Minero con suela de goma y protección de goma en la punta, pensado para el trabajo en minería. Fabricado en Argentina.', desc:'Calzado de seguridad para minería: Botín Minero con suela de goma y protección en la punta. Fabricación argentina, venta por cantidad.'},
+  seguridad:{titulo:'Calzado para seguridad privada', slug:'calzado-seguridad-privada', nombre:'Seguridad privada', intro:'Borceguí Táctico y zapatos de seguridad para vigiladores y equipos de seguridad privada, con puntera de acero o PVC.', desc:'Calzado para seguridad privada: Borceguí Táctico y zapatos de seguridad con puntera de acero o PVC. Venta por cantidad a empresas.'},
+  casual:{titulo:'Borceguí de seguridad casual', slug:'calzado-seguridad-casual', nombre:'Casual', intro:'Borceguí Todo Terreno de cuero nobuck con suela de goma y puntera de acero o PVC: seguridad para el trabajo y para el uso de todos los días.', desc:'Borceguí de seguridad casual: Todo Terreno de cuero nobuck con suela de goma y puntera de acero o PVC. Fabricación argentina.'},
+  construccion:{titulo:'Calzado de seguridad para construcción', slug:'calzado-seguridad-construccion', nombre:'Construcción', intro:'Botines y zapatos de línea económica con suela de PVC, pensados para obras, constructoras y uso ocasional.', desc:'Calzado de seguridad para construcción: línea económica con suela de PVC para obras y constructoras. Venta por cantidad, directo de fábrica.'},
+  petrolera:{titulo:'Calzado de seguridad para petroleras', slug:'calzado-seguridad-petroleras', nombre:'Petrolera', intro:'Bota Petrolera de cuero flor con caña alta y tira de tiraje, con suela de poliuretano o de goma a elección y puntera de acero o PVC.', desc:'Bota petrolera de seguridad: cuero flor, caña alta y suela de poliuretano o goma a elección. Fabricación argentina y venta por cantidad.'}
+};
+function rubroPorSlug(sl){for(var k in RUBROS){ if(RUBROS[k].slug===sl) return k } return null}
+function renderRubro(k){
+  var r=RUBROS[k];
+  document.getElementById('rubro-h1').textContent=r.titulo;
+  document.getElementById('rubro-intro').textContent=r.intro;
+  document.getElementById('rubro-lista').innerHTML=P.filter(function(p){return p.cats.indexOf(k)>=0}).map(function(p){
+    return '<a class="card" href="/productos/'+p.id+'/"><div class="ph">'+foto(p,true)+'</div><div class="info"><h3>'+esc(p.nombre)+'</h3>'+(p.eco?'<span class="eco">Línea económica</span>':'')+'</div></a>';
+  }).join('');
+  document.getElementById('rubro-otros').innerHTML=Object.keys(RUBROS).filter(function(x){return x!==k}).map(function(x){return '<a class="btn outline" style="font-size:17px;padding:8px 14px" href="/'+RUBROS[x].slug+'/">'+esc(RUBROS[x].nombre)+'</a>'}).join('');
+}
 var CERTS = [
   {n:'25AR00764.3A', titulo:'Suela de poliuretano', norma:'IRAM 3610 (4ª ed.)', fecha:'20 de octubre de 2026', file:'certificaciones/25AR00764.3A-suela-pu.pdf', dj:'certificaciones/DJC-25AR00764.3A-suela-pu.pdf', modelos:['30-131','31-131','60-131','70-131','71-131','bota-petrolera'], txt:'Calzado de seguridad con suela de poliuretano y puntera de acero. Rigidez dieléctrica de la planta exterior (D).'},
   {n:'25AR00764.2A', titulo:'Suela de PVC', norma:'IRAM 3610 (4ª ed.)', fecha:'4 de julio de 2025', file:'certificaciones/25AR00764.2A-suela-pvc.pdf', dj:'certificaciones/DJC-25AR00764.2A-suela-pvc.pdf', modelos:['10-131','11-131'], txt:'Calzado de seguridad con suela de PVC inyectada y puntera de acero. Calzado de uso general (G).'},
@@ -815,6 +847,7 @@ function parsePath(p){
   var m;
   if(/^\/productos\/?$/.test(p)) return {page:'productos'};
   if((m=p.match(/^\/productos\/([\w-]+)\/?$/))) return {page:'modelo', id:m[1]};
+  if((m=p.match(/^\/(calzado-seguridad-[\w-]+)\/?$/)) && rubroPorSlug(m[1])) return {page:'rubro', k:rubroPorSlug(m[1])};
   if(/^\/cotizacion\/?$/.test(p)) return {page:'cotizacion'};
   if(/^\/contacto\/?$/.test(p)) return {page:'contacto'};
   if(/^\/certific(?:ados|aciones)\/?$/.test(p)) return {page:'certificados'};
@@ -854,6 +887,9 @@ function seo(r, p){
   } else if(r.page==='cotizacion'){
     title = 'Pedí tu cotización por cantidad | ARSEG calzado de seguridad';
     desc = 'Armá tu cotización de calzado de seguridad ARSEG por cantidad: elegí modelos, talles y colores y te respondemos por WhatsApp o mail.';
+  } else if(r.page==='rubro'){
+    title = RUBROS[r.k].titulo+' | ARSEG';
+    desc = RUBROS[r.k].desc;
   } else if(r.page==='certificados'){
     title = 'Certificados de calzado de seguridad IRAM e ISO | ARSEG';
     desc = 'Certificados de UL de Argentina del calzado de seguridad ARSEG: normas IRAM 3610 e ISO 20345, con suela de poliuretano, PVC y goma. Descargalos en PDF.';
@@ -887,16 +923,20 @@ function route(){
   if(/^\/certificados\/?$/.test(location.pathname)) history.replaceState(null,'','/certificaciones/');
   var r = parsePath(location.pathname), p = null;
   if(!r){
-    var m = location.pathname.match(/(\d{2}-\d{3})/);
-    var viejo = m && pById(m[1]);
-    history.replaceState(null,'', viejo ? '/productos/'+viejo.id+'/' : '/');
-    r = viejo ? {page:'modelo', id:viejo.id} : {page:'inicio'};
+    var pth = location.pathname.replace(/^\/+|\/+$/g,'').toLowerCase(), dest = '/', m;
+    var VIEJAS = {'botin-minero':'/productos/minero/', 'art-fd':'/productos/tactico/', 'fichas-tecnicas':'/certificaciones/', 'rse':'/'};
+    if(VIEJAS[pth]) dest = VIEJAS[pth];
+    else if((m = pth.match(/^art-(\d{2})-?(\d{3})/)) && pById(m[1]+'-'+m[2])) dest = '/productos/'+m[1]+'-'+m[2]+'/';
+    else if(/^art-|^uploads\//.test(pth)) dest = '/productos/';
+    history.replaceState(null,'',dest);
+    r = parsePath(dest);
   }
   var page = r.page;
   if(page==='modelo'){ p = pById(r.id); renderModelo(r.id); }
   else if(page==='cotizacion'){ cotPre(new URLSearchParams(location.search).get('modelo')||''); }
   else if(page==='productos'){ renderProductos(); }
   else if(page==='certificados'){ renderCerts(); }
+  else if(page==='rubro'){ renderRubro(r.k); }
   seo(r, p);
   document.querySelectorAll('.page').forEach(function(el){el.classList.toggle('on', el.id==='pg-'+page)});
   var navKey = page==='modelo' ? 'productos' : page;
