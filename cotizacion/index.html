@@ -571,8 +571,7 @@ footer .cat-dl{font-weight:600;color:#ffd21f}
     <span>Calzado de seguridad fabricado en Argentina</span>
   </div>
   <div class="wrap foot-links">
-    <nav id="foot-links" aria-label="Modelos de calzado de seguridad"></nav>
-    <a href="/certificaciones/">Certificados</a>
+    <nav id="foot-links" aria-label="Información"><a href="/certificaciones/">Certificados</a></nav>
     <a class="cat-dl" href="catalogo-arseg.pdf" download="Catalogo-ARSEG.pdf">Descargar catálogo (PDF)</a>
   </div>
 </footer>
@@ -1036,7 +1035,6 @@ document.getElementById('chatForm').addEventListener('submit',function(e){
   e.preventDefault(); var i=document.getElementById('chatInput'), t=i.value.trim(); if(!t) return; i.value=''; quickEl.style.display='none'; addMsg(t,'me');
   var r=responder(t); setTimeout(function(){addMsg(r.a,'bot',r.ex)},350);
 });
-document.getElementById('foot-links').innerHTML = P.map(function(p){return '<a href="/productos/'+p.id+'/">'+esc(p.nombre)+'</a>'}).join('');
 window.addEventListener('popstate', route);
 window.addEventListener('hashchange', route);
 route();
