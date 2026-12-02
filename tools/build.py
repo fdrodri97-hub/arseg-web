@@ -6,7 +6,7 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 SITE = 'https://www.arseg.com.ar'
 src = open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()
 # limpia lo inyectado por una corrida anterior, asi el script se puede repetir
-src = re.sub(r'(<base href="/">)\n(?:<link rel="canonical"[^\n]*\n|<meta property="og:[^\n]*\n|<script type="application/ld\+json" id="ld">[^\n]*</script>\n)+', r'\1\n', src)
+src = re.sub(r'^(?:<link rel="canonical"|<meta property="og:|<script type="application/ld\+json" id="ld">)[^\n]*\n', '', src, flags=re.M)
 open(os.path.join(ROOT, 'index.html'), 'w', encoding='utf-8').write(src)
 
 class H(http.server.SimpleHTTPRequestHandler):
