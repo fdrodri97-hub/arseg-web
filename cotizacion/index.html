@@ -531,7 +531,7 @@ footer .cat-dl{font-weight:600;color:#ffd21f}
   <div class="pagehead">
     <div class="wrap">
       <h1 class="page-title">Certificados</h1>
-      <p>Nuestro calzado de seguridad está certificado por UL de Argentina según normas IRAM e ISO. Acá podés ver y descargar cada certificado y su declaración jurada de conformidad.</p>
+      <p>Nuestro calzado de seguridad está certificado por UL de Argentina según normas IRAM e ISO. Acá podés ver cada certificado y su declaración jurada de conformidad.</p>
     </div>
   </div>
   <section style="padding-top:44px">
@@ -879,7 +879,7 @@ function seo(r, p){
 }
 function renderCerts(){
   document.getElementById('certs').innerHTML = CERTS.map(function(c){
-    return '<article class="cert"><span class="meta">'+esc(c.norma)+' · UL de Argentina</span><h2>'+esc(c.titulo)+'</h2><p>'+esc(c.txt)+'</p><p class="meta">Certificado '+esc(c.n)+'</p><div class="cert-btns"><a class="btn outline" href="'+c.file+'" download>Certificado (PDF)</a><a class="btn outline" href="'+c.dj+'" download>Declaración jurada (PDF)</a></div></article>';
+    return '<article class="cert"><span class="meta">'+esc(c.norma)+' · UL de Argentina</span><h2>'+esc(c.titulo)+'</h2><p>'+esc(c.txt)+'</p><p class="meta">Certificado '+esc(c.n)+'</p><div class="cert-btns"><a class="btn outline" href="'+c.file+'" target="_blank" rel="noopener">Ver certificado</a><a class="btn outline" href="'+c.dj+'" target="_blank" rel="noopener">Ver declaración jurada</a></div></article>';
   }).join('');
 }
 function route(){
