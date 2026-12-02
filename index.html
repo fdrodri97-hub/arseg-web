@@ -437,7 +437,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
           <div id="cot-lines"></div>
           <button type="button" class="btn outline cot-add" id="cot-add">+ Agregar otro modelo</button>
           <div class="cot-total" id="cot-total">Total: 0 pares</div>
-          <p class="cot-warn" id="cot-warn" hidden>Ojo: la compra mínima es de 30 pares en total.</p>
           <div class="cot-grid">
             <div><label for="cot-nombre">Tu nombre</label><input id="cot-nombre" autocomplete="name"></div>
             <div><label for="cot-empresa">Empresa</label><input id="cot-empresa" autocomplete="organization"></div>
@@ -687,7 +686,6 @@ function cotRender(){
 function cotTotal(){
   var t=cot.reduce(function(a,l){return a+(parseInt(l.n,10)||0)},0);
   document.getElementById('cot-total').textContent='Total: '+t+(t===1?' par':' pares');
-  document.getElementById('cot-warn').hidden = !(t>0 && t<30);
 }
 function cotMsg(){
   var v=function(id){return document.getElementById(id).value.trim()};
