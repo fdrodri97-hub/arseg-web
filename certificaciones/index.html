@@ -137,7 +137,8 @@ section{padding:76px 0}
 .cert p{color:var(--steel);font-size:17px}
 .cert ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px}
 .cert li a{display:inline-block;background:var(--ink);color:var(--yellow);font-family:var(--display);font-weight:700;letter-spacing:.06em;font-size:17px;padding:2px 10px}
-.cert .btn{margin-top:auto;align-self:flex-start}
+.cert .cert-btns{margin-top:auto;display:flex;flex-wrap:wrap;gap:10px}
+.cert .btn{padding:12px 18px;font-size:18px}
 .cert-note{margin-top:28px;font-size:16px;color:var(--steel);max-width:44em}
 .cert-line{margin:0 0 18px;font-size:17px}
 .cert-line a{font-weight:700;text-decoration:underline;text-decoration-color:var(--yellow);text-decoration-thickness:3px;text-underline-offset:3px}
@@ -530,7 +531,7 @@ footer .cat-dl{font-weight:600;color:#ffd21f}
   <div class="pagehead">
     <div class="wrap">
       <h1 class="page-title">Certificados</h1>
-      <p>Nuestro calzado de seguridad está certificado por UL de Argentina según normas IRAM e ISO. Acá podés ver y descargar cada certificado.</p>
+      <p>Nuestro calzado de seguridad está certificado por UL de Argentina según normas IRAM e ISO. Acá podés ver y descargar cada certificado y su declaración jurada de conformidad.</p>
     </div>
   </div>
   <section style="padding-top:44px">
@@ -631,10 +632,10 @@ P.forEach(function(p){
   p.talles = p.id==='bota-petrolera' ? 'Poliuretano: 37 al 46 · Goma: 35 al 47' : (/^(30|31|60|70|71)-131$/.test(p.id) ? '37 al 46' : '35 al 47');
 });
 var CERTS = [
-  {n:'25AR00764.3A', titulo:'Suela de poliuretano', norma:'IRAM 3610 (4ª ed.)', fecha:'20 de octubre de 2026', file:'certificaciones/25AR00764.3A-suela-pu.pdf', modelos:['30-131','31-131','60-131','70-131','71-131','bota-petrolera'], txt:'Calzado de seguridad con suela de poliuretano y puntera de acero. Rigidez dieléctrica de la planta exterior (D).'},
-  {n:'25AR00764.2A', titulo:'Suela de PVC', norma:'IRAM 3610 (4ª ed.)', fecha:'4 de julio de 2025', file:'certificaciones/25AR00764.2A-suela-pvc.pdf', modelos:['10-131','11-131'], txt:'Calzado de seguridad con suela de PVC inyectada y puntera de acero. Calzado de uso general (G).'},
-  {n:'25AR00764.1', titulo:'Suela de goma', norma:'IRAM 3610 (4ª ed.)', fecha:'2 de junio de 2025', file:'certificaciones/25AR00764.1-suela-goma.pdf', modelos:['20-131'], txt:'Calzado de seguridad de cuero box con suela de goma pegada y cosida y puntera de acero. Rigidez dieléctrica de la planta exterior (D).'},
-  {n:'25AR00864.1', titulo:'Calzado de minería', norma:'ISO 20345:2021', fecha:'1 de agosto de 2025', file:'certificaciones/25AR00864.1-botin-minero.pdf', modelos:['minero'], txt:'Calzado de seguridad para minería con puntera de acero y suela de caucho. Calzado híbrido SBH con resistencia al deslizamiento SR.'}
+  {n:'25AR00764.3A', titulo:'Suela de poliuretano', norma:'IRAM 3610 (4ª ed.)', fecha:'20 de octubre de 2026', file:'certificaciones/25AR00764.3A-suela-pu.pdf', dj:'certificaciones/DJC-25AR00764.3A-suela-pu.pdf', modelos:['30-131','31-131','60-131','70-131','71-131','bota-petrolera'], txt:'Calzado de seguridad con suela de poliuretano y puntera de acero. Rigidez dieléctrica de la planta exterior (D).'},
+  {n:'25AR00764.2A', titulo:'Suela de PVC', norma:'IRAM 3610 (4ª ed.)', fecha:'4 de julio de 2025', file:'certificaciones/25AR00764.2A-suela-pvc.pdf', dj:'certificaciones/DJC-25AR00764.2A-suela-pvc.pdf', modelos:['10-131','11-131'], txt:'Calzado de seguridad con suela de PVC inyectada y puntera de acero. Calzado de uso general (G).'},
+  {n:'25AR00764.1', titulo:'Suela de goma', norma:'IRAM 3610 (4ª ed.)', fecha:'2 de junio de 2025', file:'certificaciones/25AR00764.1-suela-goma.pdf', dj:'certificaciones/DJC-25AR00764.1-suela-goma.pdf', modelos:['20-131'], txt:'Calzado de seguridad de cuero box con suela de goma pegada y cosida y puntera de acero. Rigidez dieléctrica de la planta exterior (D).'},
+  {n:'25AR00864.1', titulo:'Calzado de minería', norma:'ISO 20345:2021', fecha:'1 de agosto de 2025', file:'certificaciones/25AR00864.1-botin-minero.pdf', dj:'certificaciones/DJC-25AR00864.1-botin-minero.pdf', modelos:['minero'], txt:'Calzado de seguridad para minería con puntera de acero y suela de caucho. Calzado híbrido SBH con resistencia al deslizamiento SR.'}
 ];
 function certDe(id){return CERTS.filter(function(c){return c.modelos.indexOf(id)>=0})[0]}
 var ECO_TXT='Línea económica: pensada para obras, constructoras y uso ocasional, no para uso intensivo o prolongado.';
@@ -878,7 +879,7 @@ function seo(r, p){
 }
 function renderCerts(){
   document.getElementById('certs').innerHTML = CERTS.map(function(c){
-    return '<article class="cert"><span class="meta">'+esc(c.norma)+' · UL de Argentina</span><h2>'+esc(c.titulo)+'</h2><p>'+esc(c.txt)+'</p><p class="meta">Certificado '+esc(c.n)+'</p><a class="btn outline" href="'+c.file+'" download>Descargar certificado (PDF)</a></article>';
+    return '<article class="cert"><span class="meta">'+esc(c.norma)+' · UL de Argentina</span><h2>'+esc(c.titulo)+'</h2><p>'+esc(c.txt)+'</p><p class="meta">Certificado '+esc(c.n)+'</p><div class="cert-btns"><a class="btn outline" href="'+c.file+'" download>Certificado (PDF)</a><a class="btn outline" href="'+c.dj+'" download>Declaración jurada (PDF)</a></div></article>';
   }).join('');
 }
 function route(){
