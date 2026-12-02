@@ -12,7 +12,8 @@ open(os.path.join(ROOT, 'index.html'), 'w', encoding='utf-8').write(src)
 class H(http.server.SimpleHTTPRequestHandler):
     def do_GET(self):
         fs = os.path.join(ROOT, self.path.split('?')[0].lstrip('/'))
-        if not os.path.isfile(fs) and not os.path.isfile(os.path.join(fs, 'index.html')):
+        # toda ruta de pagina se sirve desde el index.html base (no desde copias generadas antes)
+        if not os.path.splitext(fs)[1]:
             self.path = '/index.html'
         return super().do_GET()
     def log_message(self, *a): pass
