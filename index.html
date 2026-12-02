@@ -2,9 +2,19 @@
 <html lang="es-AR">
 <head>
 <meta charset="utf-8">
+<base href="/">
+<link rel="canonical" href="https://www.arseg.com.ar/">
+<meta property="og:title" content="ARSEG | Calzado de seguridad fabricado en Argentina">
+<meta property="og:description" content="ARSEG fabrica calzado de seguridad en Argentina: botines, zapatos, borceguíes y botas con puntera de acero o PVC. Venta por cantidad a empresas, distribuidores y revendedores.">
+<meta property="og:url" content="https://www.arseg.com.ar/">
+<meta property="og:image" content="https://www.arseg.com.ar/img/banner.jpg">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:site_name" content="ARSEG">
+<script type="application/ld+json" id="ld">{"@context":"https://schema.org","@type":"Organization","name":"ARSEG","legalName":"Calzado Sudamericano S.R.L.","url":"https://www.arseg.com.ar/","logo":"https://www.arseg.com.ar/img/logo.jpg","email":"ventas@arseg.com.ar","telephone":"+54 9 11 5385-8131","sameAs":["https://www.instagram.com/arsegcalzados/"]}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ARSEG Calzado de Seguridad</title>
-<meta name="description" content="ARSEG fabrica calzado de seguridad en Argentina. Botines, zapatos y borceguíes. Venta por mayor a empresas, distribuidores y revendedores.">
+<title>ARSEG | Calzado de seguridad fabricado en Argentina</title>
+<meta name="description" content="ARSEG fabrica calzado de seguridad en Argentina: botines, zapatos, borceguíes y botas con puntera de acero o PVC. Venta por cantidad a empresas, distribuidores y revendedores.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
@@ -198,6 +208,11 @@ dd a:hover{background:var(--yellow);color:var(--ink)}
 
 footer{background:var(--ink);color:#9aa1a7;font-size:15px;padding:22px 0 30px;border-top:1px solid #3a4148}
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer .foot-links{margin-top:14px;align-items:flex-start}
+footer .foot-links nav{display:flex;flex-wrap:wrap;gap:6px 16px;max-width:760px}
+footer a{color:#c9ced2;text-decoration:none}
+footer a:hover,footer a:focus-visible{color:#fff;text-decoration:underline}
+footer .cat-dl{font-weight:600;color:#ffd21f}
 
 
 /* chat */
@@ -304,13 +319,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <div class="hazard" aria-hidden="true"></div>
 <header>
   <div class="wrap nav">
-    <a class="logo" href="#inicio" aria-label="ARSEG, inicio"><img src="img/logo.jpg" alt="ARSEG Calzado de Seguridad" width="700" height="259"></a>
+    <a class="logo" href="/" aria-label="ARSEG, inicio"><img src="img/logo.jpg" alt="ARSEG Calzado de Seguridad" width="700" height="259"></a>
     <nav aria-label="Principal">
       <ul>
-        <li><a href="#inicio" data-nav="inicio">Inicio</a></li>
-        <li><a href="#productos" data-nav="productos">Productos</a></li>
-        <li><a href="#cotizacion" data-nav="cotizacion">Cotización</a></li>
-        <li><a href="#contacto" data-nav="contacto">Contacto</a></li>
+        <li><a href="/" data-nav="inicio">Inicio</a></li>
+        <li><a href="/productos/" data-nav="productos">Productos</a></li>
+        <li><a href="/cotizacion/" data-nav="cotizacion">Cotización</a></li>
+        <li><a href="/contacto/" data-nav="contacto">Contacto</a></li>
       </ul>
     </nav>
   </div>
@@ -327,8 +342,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         <div class="wrap">
           <h1>Protección para <em>cada paso</em> del trabajo.</h1>
           <div class="cta">
-            <a class="btn primary" href="#cotizacion">Armá tu cotización</a>
-            <a class="btn ghost" href="#productos">Ver productos</a>
+            <a class="btn primary" href="/cotizacion/">Armá tu cotización</a>
+            <a class="btn ghost" href="/productos/">Ver productos</a>
           </div>
         </div>
       </div>
@@ -337,8 +352,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         <div class="wrap">
           <h1>Calzado de seguridad para la <em>industria argentina.</em></h1>
           <div class="cta">
-            <a class="btn primary" href="#cotizacion">Armá tu cotización</a>
-            <a class="btn ghost" href="#productos">Ver productos</a>
+            <a class="btn primary" href="/cotizacion/">Armá tu cotización</a>
+            <a class="btn ghost" href="/productos/">Ver productos</a>
           </div>
         </div>
       </div>
@@ -347,8 +362,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         <div class="wrap">
           <h1>Hecho para el <em>trabajo.</em> Listo para la calle.</h1>
           <div class="cta">
-            <a class="btn primary" href="#cotizacion">Armá tu cotización</a>
-            <a class="btn ghost" href="#productos">Ver productos</a>
+            <a class="btn primary" href="/cotizacion/">Armá tu cotización</a>
+            <a class="btn ghost" href="/productos/">Ver productos</a>
           </div>
         </div>
       </div>
@@ -375,13 +390,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         <p>Elegí según para qué lo vas a usar y entrá para ver los modelos.</p>
       </div>
       <div class="types">
-        <a class="type" href="#productos" data-filter-cat="industria"><div class="ph"><img src="img/m70-131.jpg" alt="Industria ARSEG" loading="lazy" width="900" height="675"></div><div class="lbl">Industria <span>→</span></div></a>
-        <a class="type" href="#productos" data-filter-cat="logistica"><div class="ph"><img src="img/m71-131.jpg" alt="Logística y depósito ARSEG" loading="lazy" width="900" height="675"></div><div class="lbl">Logística y depósito <span>→</span></div></a>
-        <a class="type" href="#productos" data-filter-cat="mineria"><div class="ph"><img src="img/minero-negro.jpg" alt="Minería ARSEG" loading="lazy" width="900" height="675"></div><div class="lbl">Minería <span>→</span></div></a>
-        <a class="type" href="#productos" data-filter-cat="seguridad"><div class="ph"><img src="img/tactico.jpg" alt="Seguridad privada ARSEG" loading="lazy" width="900" height="675"></div><div class="lbl">Seguridad privada <span>→</span></div></a>
-        <a class="type" href="#productos" data-filter-cat="casual"><div class="ph"><img src="img/todoterreno.jpg" alt="Casual ARSEG" loading="lazy" width="900" height="675"></div><div class="lbl">Casual <span>→</span></div></a>
-        <a class="type" href="#productos" data-filter-cat="construccion"><div class="ph"><img src="img/m10-131.jpg" alt="Construcción ARSEG" loading="lazy" width="900" height="675"></div><div class="lbl">Construcción <span>→</span></div></a>
-        <a class="type" href="#productos" data-filter-cat="petrolera"><div class="ph"><img src="img/botapetrolera.jpg" alt="Petrolera ARSEG" loading="lazy" width="900" height="675"></div><div class="lbl">Petrolera <span>→</span></div></a>
+        <a class="type" href="/productos/" data-filter-cat="industria"><div class="ph"><img src="img/m70-131.jpg" alt="Industria ARSEG" loading="lazy" width="900" height="675"></div><div class="lbl">Industria <span>→</span></div></a>
+        <a class="type" href="/productos/" data-filter-cat="logistica"><div class="ph"><img src="img/m71-131.jpg" alt="Logística y depósito ARSEG" loading="lazy" width="900" height="675"></div><div class="lbl">Logística y depósito <span>→</span></div></a>
+        <a class="type" href="/productos/" data-filter-cat="mineria"><div class="ph"><img src="img/minero-negro.jpg" alt="Minería ARSEG" loading="lazy" width="900" height="675"></div><div class="lbl">Minería <span>→</span></div></a>
+        <a class="type" href="/productos/" data-filter-cat="seguridad"><div class="ph"><img src="img/tactico.jpg" alt="Seguridad privada ARSEG" loading="lazy" width="900" height="675"></div><div class="lbl">Seguridad privada <span>→</span></div></a>
+        <a class="type" href="/productos/" data-filter-cat="casual"><div class="ph"><img src="img/todoterreno.jpg" alt="Casual ARSEG" loading="lazy" width="900" height="675"></div><div class="lbl">Casual <span>→</span></div></a>
+        <a class="type" href="/productos/" data-filter-cat="construccion"><div class="ph"><img src="img/m10-131.jpg" alt="Construcción ARSEG" loading="lazy" width="900" height="675"></div><div class="lbl">Construcción <span>→</span></div></a>
+        <a class="type" href="/productos/" data-filter-cat="petrolera"><div class="ph"><img src="img/botapetrolera.jpg" alt="Petrolera ARSEG" loading="lazy" width="900" height="675"></div><div class="lbl">Petrolera <span>→</span></div></a>
       </div>
     </div>
   </section>
@@ -393,6 +408,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <div class="wrap">
       <h1 class="page-title">Productos</h1>
       <p>Elegí tu calzado según el uso. Entrá a cada modelo para ver el detalle y consultar.</p>
+      <p style="margin-top:16px"><a class="btn outline" href="catalogo-arseg.pdf" download="Catalogo-ARSEG.pdf">Descargar catálogo (PDF)</a></p>
     </div>
   </div>
   <section style="padding-top:44px">
@@ -489,7 +505,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         <div><h3>Industria</h3><p>Plantas, depósitos y áreas de producción.</p></div>
         <div><h3>Distribuidores</h3><p>Revendedores que quieren sumar una marca con fábrica propia.</p></div>
       </div>
-      <div class="cta"><a class="btn outline" href="#cotizacion">Armá tu cotización</a></div>
+      <div class="cta"><a class="btn outline" href="/cotizacion/">Armá tu cotización</a></div>
     </div>
   </section>
 </div>
@@ -509,7 +525,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
           <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/arsegcalzados" rel="noopener">@arsegcalzados</a></dd></div>
           <div><dt>Fábrica</dt><dd>San Martín, Buenos Aires</dd></div>
         </dl>
-        <div class="cta"><a class="btn primary" href="#cotizacion">Armá tu cotización</a></div>
+        <div class="cta"><a class="btn primary" href="/cotizacion/">Armá tu cotización</a></div>
       </div>
     </section>
   </div>
@@ -522,6 +538,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   <div class="wrap">
     <span>© 2026 ARSEG · Calzado Sudamericano S.R.L.</span>
     <span>Calzado de seguridad fabricado en Argentina</span>
+  </div>
+  <div class="wrap foot-links">
+    <nav id="foot-links" aria-label="Modelos de calzado de seguridad"></nav>
+    <a class="cat-dl" href="catalogo-arseg.pdf" download="Catalogo-ARSEG.pdf">Descargar catálogo (PDF)</a>
   </div>
 </footer>
 
@@ -614,7 +634,7 @@ function renderProductos(){
   chips(document.getElementById('f-cat'), CATS, 'cat', fCat, disp);
   var list = P.filter(function(p){return !fCat || p.cats.indexOf(fCat)>=0});
   var out = list.map(function(p){
-    return '<a class="card" href="#modelo-'+p.id+'"><div class="ph">'+foto(p,true)+'</div><div class="info"><h3>'+esc(p.nombre)+'</h3>'+(p.eco?'<span class="eco">Línea económica</span>':'')+'</div></a>';
+    return '<a class="card" href="/productos/'+p.id+'/"><div class="ph">'+foto(p,true)+'</div><div class="info"><h3>'+esc(p.nombre)+'</h3>'+(p.eco?'<span class="eco">Línea económica</span>':'')+'</div></a>';
   }).join('');
   document.getElementById('lista').innerHTML = out || '<p class="empty">No hay modelos con esa combinación. Probá con otro filtro.</p>';
 }
@@ -626,21 +646,21 @@ function specsHtml(p){
 function renderModelo(id){
   var p = P.filter(function(x){return x.id===id})[0];
   var box = document.getElementById('ficha');
-  if(!p){ box.innerHTML = '<p class="empty">No encontramos ese modelo. <a href="#productos">Volver a productos</a></p>'; return; }
+  if(!p){ box.innerHTML = '<p class="empty">No encontramos ese modelo. <a href="/productos/">Volver a productos</a></p>'; return; }
   var tags = '';
   var msg = encodeURIComponent('Hola, quiero consultar por el modelo '+p.nombre+'.');
   var c0 = p.cats[0];
   var otros = P.filter(function(x){return c0 && x.cats.indexOf(c0)>=0 && x.id!==p.id});
   var more = otros.length ? '<div class="more"><h2>Más para '+CATS[c0].toLowerCase()+'</h2><div class="grid">'+otros.map(function(o){
-    return '<a class="card" href="#modelo-'+o.id+'"><div class="ph">'+foto(o,true)+'</div><div class="info"><h3>'+esc(o.nombre)+'</h3>'+(o.eco?'<span class="eco">Línea económica</span>':'')+'</div></a>';
+    return '<a class="card" href="/productos/'+o.id+'/"><div class="ph">'+foto(o,true)+'</div><div class="info"><h3>'+esc(o.nombre)+'</h3>'+(o.eco?'<span class="eco">Línea económica</span>':'')+'</div></a>';
   }).join('')+'</div></div>' : '';
-  box.innerHTML = '<p class="crumbs"><a href="#productos">Productos</a> / '+esc(p.nombre)+'</p>'
+  box.innerHTML = '<p class="crumbs"><a href="/productos/">Productos</a> / '+esc(p.nombre)+'</p>'
     + '<div class="detail"><div class="media"><div class="ph">'+foto(p,false)+'</div>'+swatchesHtml(p)+'</div>'
     + '<div><h1>'+esc(p.nombre)+'</h1>'+(tags||'<div style="height:18px"></div>')
     + (p.eco?'<p class="eco-note"><b>Línea económica.</b> Pensada para obras, constructoras y uso ocasional; no para uso intensivo o prolongado.</p>':'')
     + specsHtml(p)
     + '<p>Fabricado por ARSEG. Consultanos talles, colores y disponibilidad, y te pasamos la cotización por cantidad.</p>'
-    + '<div class="cta"><a class="btn primary" href="#cotizar-'+p.id+'">Cotizar este modelo</a><a class="btn outline" href="'+WA+'?text='+msg+'" rel="noopener">Consultar por WhatsApp</a></div></div></div>' + more;
+    + '<div class="cta"><a class="btn primary" href="/cotizacion/?modelo='+p.id+'">Cotizar este modelo</a><a class="btn outline" href="'+WA+'?text='+msg+'" rel="noopener">Consultar por WhatsApp</a></div></div></div>' + more;
 }
 
 
@@ -724,7 +744,7 @@ document.addEventListener('click',function(e){
     var val=function(id){return document.getElementById(id).value.trim()};
     b.disabled=true; b.textContent='Enviando…';
     fetch(COT_ENDPOINT,{method:'POST',mode:'no-cors',body:JSON.stringify({nombre:val('cot-nombre'),empresa:val('cot-empresa'),contacto:tel,localidad:val('cot-loc'),notas:val('cot-notas'),pedido:r.txt})})
-      .then(function(){ document.getElementById('cot').innerHTML='<h2>¡Listo, recibimos tu solicitud!</h2><p class="sub">Todavía no es un pedido confirmado: te respondemos a la brevedad con la cotización y los precios.</p><a class="btn outline" href="#productos">Volver a productos</a>'; })
+      .then(function(){ document.getElementById('cot').innerHTML='<h2>¡Listo, recibimos tu solicitud!</h2><p class="sub">Todavía no es un pedido confirmado: te respondemos a la brevedad con la cotización y los precios.</p><a class="btn outline" href="/productos/">Volver a productos</a>'; })
       .catch(function(){ b.disabled=false; b.textContent='Armar cotización'; err.textContent='No pudimos enviarlo. Probá de nuevo o mandalo por WhatsApp o mail.'; document.querySelectorAll('#cot [data-send]').forEach(function(x){x.hidden=false}); b.hidden=true; });
     return;
   }
@@ -749,18 +769,98 @@ document.addEventListener('click',function(e){
   var a=e.target.closest('[data-add]'); if(a){ cotPre(a.dataset.add); a.textContent='✓ '+pById(a.dataset.add).nombre; }
 });
 
+var SITE = 'https://www.arseg.com.ar';
+function parsePath(p){
+  p = p.replace(/index\.html$/,'');
+  if(p===''||p==='/') return {page:'inicio'};
+  var m;
+  if(/^\/productos\/?$/.test(p)) return {page:'productos'};
+  if((m=p.match(/^\/productos\/([\w-]+)\/?$/))) return {page:'modelo', id:m[1]};
+  if(/^\/cotizacion\/?$/.test(p)) return {page:'cotizacion'};
+  if(/^\/contacto\/?$/.test(p)) return {page:'contacto'};
+  return null;
+}
+function legacyHash(h){
+  if(h.indexOf('modelo-')===0) return '/productos/'+h.slice(7)+'/';
+  if(h.indexOf('cotizar-')===0) return '/cotizacion/?modelo='+h.slice(8);
+  return {inicio:'/', productos:'/productos/', cotizacion:'/cotizacion/', mayoristas:'/cotizacion/', cotizar:'/cotizacion/', contacto:'/contacto/'}[h] || null;
+}
+function setMeta(sel, attr, val, mk){
+  var el = document.head.querySelector(sel);
+  if(!el){ el = document.createElement(mk[0]); for(var k in mk[1]) el.setAttribute(k, mk[1][k]); document.head.appendChild(el); }
+  el.setAttribute(attr, val);
+}
+function seo(r, p){
+  var path = location.pathname.replace(/index\.html$/,'');
+  var title, desc, img = SITE+'/img/banner.jpg', ld = null;
+  if(r.page==='inicio'){
+    title = 'ARSEG | Calzado de seguridad fabricado en Argentina';
+    desc = 'ARSEG fabrica calzado de seguridad en Argentina: botines, zapatos, borceguíes y botas con puntera de acero o PVC. Venta por cantidad a empresas, distribuidores y revendedores.';
+    ld = {'@context':'https://schema.org','@type':'Organization',name:'ARSEG',legalName:'Calzado Sudamericano S.R.L.',url:SITE+'/',logo:SITE+'/img/logo.jpg',email:'ventas@arseg.com.ar',telephone:'+54 9 11 5385-8131',sameAs:['https://www.instagram.com/arsegcalzados/']};
+  } else if(r.page==='productos'){
+    title = 'Calzado de seguridad: botines, zapatos, borceguíes y botas | ARSEG';
+    desc = 'Todos los modelos de calzado de seguridad ARSEG: botines, zapatos, borceguíes y botas para industria, minería, logística, construcción, seguridad privada y petroleras.';
+  } else if(r.page==='modelo' && p){
+    title = p.nombre+' | Calzado de seguridad ARSEG';
+    var det = [];
+    function lc(x){return x.toLowerCase().replace(/pvc/g,'PVC')}
+    if(p.puntera) det.push('puntera de '+lc(p.puntera));
+    if(p.suela) det.push('suela de '+lc(p.suela));
+    if(p.cuero) det.push('cuero '+lc(p.cuero));
+    if(p.talles) det.push('talles '+p.talles);
+    desc = p.nombre+': '+TIPO_UNO[p.tipo].toLowerCase()+' de seguridad de fabricación argentina'+(det.length?', con '+det.join(', '):'')+'. Venta por cantidad, directo de fábrica.';
+    if(p.img) img = SITE+'/'+p.img;
+    ld = {'@context':'https://schema.org','@type':'Product',name:p.nombre,description:desc,image:img,brand:{'@type':'Brand',name:'ARSEG'},manufacturer:{'@type':'Organization',name:'Calzado Sudamericano S.R.L.'},category:'Calzado de seguridad',url:SITE+path};
+  } else if(r.page==='cotizacion'){
+    title = 'Pedí tu cotización por cantidad | ARSEG calzado de seguridad';
+    desc = 'Armá tu cotización de calzado de seguridad ARSEG por cantidad: elegí modelos, talles y colores y te respondemos por WhatsApp o mail.';
+  } else if(r.page==='contacto'){
+    title = 'Contacto | ARSEG calzado de seguridad';
+    desc = 'Contactá a ARSEG: WhatsApp 11-5385-8131, ventas@arseg.com.ar e Instagram @arsegcalzados. Fabricamos en San Martín, Buenos Aires.';
+  } else {
+    title = 'Modelo no encontrado | ARSEG'; desc = 'Este modelo no existe. Mirá todo el calzado de seguridad de ARSEG.';
+  }
+  document.title = title;
+  setMeta('meta[name="description"]','content',desc,['meta',{name:'description'}]);
+  setMeta('link[rel="canonical"]','href',SITE+path,['link',{rel:'canonical'}]);
+  setMeta('meta[property="og:title"]','content',title,['meta',{property:'og:title'}]);
+  setMeta('meta[property="og:description"]','content',desc,['meta',{property:'og:description'}]);
+  setMeta('meta[property="og:url"]','content',SITE+path,['meta',{property:'og:url'}]);
+  setMeta('meta[property="og:image"]','content',img,['meta',{property:'og:image'}]);
+  setMeta('meta[property="og:type"]','content',r.page==='modelo'?'product':'website',['meta',{property:'og:type'}]);
+  setMeta('meta[property="og:locale"]','content','es_AR',['meta',{property:'og:locale'}]);
+  setMeta('meta[property="og:site_name"]','content','ARSEG',['meta',{property:'og:site_name'}]);
+  var old = document.getElementById('ld'); if(old) old.remove();
+  if(ld){ var sc = document.createElement('script'); sc.type='application/ld+json'; sc.id='ld'; sc.textContent = JSON.stringify(ld); document.head.appendChild(sc); }
+}
 function route(){
-  var h = (location.hash||'#inicio').slice(1);
-  var page = 'inicio';
-  if(h.indexOf('modelo-')===0){ page='modelo'; renderModelo(h.slice(7)); }
-  else if(h==='cotizar' || h.indexOf('cotizar-')===0){ page='cotizacion'; cotPre(h.slice(8)); }
-  else if(h==='cotizacion' || h==='mayoristas'){ page='cotizacion'; cotPre(''); }
-  else if(['inicio','productos','contacto'].indexOf(h)>=0){ page=h; if(h==='productos') renderProductos(); }
+  var hh = location.hash.slice(1);
+  if(hh){ var lp = legacyHash(hh); if(lp) history.replaceState(null,'',lp); }
+  var r = parsePath(location.pathname), p = null;
+  if(!r){
+    var m = location.pathname.match(/(\d{2}-\d{3})/);
+    var viejo = m && pById(m[1]);
+    history.replaceState(null,'', viejo ? '/productos/'+viejo.id+'/' : '/');
+    r = viejo ? {page:'modelo', id:viejo.id} : {page:'inicio'};
+  }
+  var page = r.page;
+  if(page==='modelo'){ p = pById(r.id); renderModelo(r.id); }
+  else if(page==='cotizacion'){ cotPre(new URLSearchParams(location.search).get('modelo')||''); }
+  else if(page==='productos'){ renderProductos(); }
+  seo(r, p);
   document.querySelectorAll('.page').forEach(function(el){el.classList.toggle('on', el.id==='pg-'+page)});
   var navKey = page==='modelo' ? 'productos' : page;
   document.querySelectorAll('nav a').forEach(function(a){a.classList.toggle('on', a.dataset.nav===navKey)});
   window.scrollTo(0,0);
 }
+document.addEventListener('click', function(e){
+  if(e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+  var a = e.target.closest('a[href]'); if(!a || a.target || a.hasAttribute('download')) return;
+  var u = a.getAttribute('href');
+  if(u.charAt(0)!=='/' || u.charAt(1)==='/') return;
+  if(!parsePath(u.split('?')[0].split('#')[0])) return;
+  e.preventDefault(); history.pushState(null,'',u); route();
+});
 
 document.addEventListener('click', function(e){
   var sw = e.target.closest('.sw');
@@ -780,14 +880,14 @@ document.addEventListener('click', function(e){
   }
   var t = e.target.closest('[data-filter-cat]');
   if(t){ fCat = t.dataset.filterCat; }
-  var main = e.target.closest('a[href="#productos"]');
-  if(main && !t){ fCat = null; if(location.hash==='#productos') renderProductos(); }
+  var main = e.target.closest('a[href="/productos/"]');
+  if(main && !t){ fCat = null; }
 });
 
 /* Chat guiado. Responde con textos fijos y deriva a WhatsApp. Para sumar una opción: agregar una línea en OPCIONES. */
 var OPCIONES = [
   {q:'Quiero cotizar por cantidad', a:'Con gusto. Para pasarte precio necesitamos el modelo, los talles y la cantidad aproximada. Escribinos por WhatsApp y te respondemos con la cotización.', wa:'Hola, quiero cotizar calzado por cantidad.'},
-  {q:'Consultar un modelo', a:'Mirá los modelos en la sección Productos. Cada ficha tiene un botón para consultar ese modelo puntual, o contanos acá cuál te interesa.', wa:'Hola, quiero consultar por un modelo de calzado.', link:['#productos','Ver productos']},
+  {q:'Consultar un modelo', a:'Mirá los modelos en la sección Productos. Cada ficha tiene un botón para consultar ese modelo puntual, o contanos acá cuál te interesa.', wa:'Hola, quiero consultar por un modelo de calzado.', link:['/productos/','Ver productos']},
   {q:'Quiero ser distribuidor', a:'Fabricamos nosotros y trabajamos con distribuidores y revendedores de todo el país. Contanos tu zona y qué rubro atendés y te pasamos las condiciones.', wa:'Hola, quiero ser distribuidor de ARSEG.'},
   {q:'Hablar por WhatsApp', a:'Perfecto, seguimos por WhatsApp.', wa:'Hola, quiero hacer una consulta.'}
 ];
@@ -807,7 +907,7 @@ var FAQ = {
 };
 function norm(t){return t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
 function has(t,words){return words.some(function(w){return t.indexOf(w)>=0})}
-function ficha(p){return [['#modelo-'+p.id,'Ver ficha de '+p.nombre,false]]}
+function ficha(p){return [['/productos/'+p.id+'/','Ver ficha de '+p.nombre,false]]}
 function resumen(p){
   var partes=[p.nombre+': '+TIPO_UNO[p.tipo].toLowerCase()+' de seguridad'+'.'];
   if(p.cats.length) partes.push('Lo encontrás en: '+p.cats.map(function(c){return CATS[c]}).join(', ')+'.');
@@ -837,12 +937,12 @@ function responder(texto){
   var t=norm(texto), wa=function(x){return [waLink(x),'Seguir por WhatsApp',true]};
   var ms=modelosEn(t);
   if(ms.length===1){var p=ms[0]; var extra = (has(t,['color','negro','marron','blanco']) && /-131$/.test(p.id)) ? ' El código -131 es el modelo en negro. Si lo necesitás en marrón o blanco, consultanos.' : ''; var pr = has(t,['precio','cuanto','sale','vale','cotiz','mayor']) ? ' El precio depende de la cantidad: pedinos la cotización por WhatsApp.' : ''; return {a:resumen(p)+extra+pr, ex:ficha(p).concat([wa('Hola, quiero consultar por el modelo '+p.nombre+'.')])}}
-  if(ms.length>1){return {a:'Encontré estos modelos: '+ms.map(function(p){return p.nombre}).join(', ')+'. Entrá a Productos para verlos o decime cuál te interesa.', ex:[['#productos','Ver productos',false,function(){fCat=null}]]}}
+  if(ms.length>1){return {a:'Encontré estos modelos: '+ms.map(function(p){return p.nombre}).join(', ')+'. Entrá a Productos para verlos o decime cuál te interesa.', ex:[['/productos/','Ver productos',false,function(){fCat=null}]]}}
   var tipo = has(t,['botin']) ? 'botin' : has(t,['zapato']) ? 'zapato' : has(t,['borcegui']) ? 'borceguí' : null;
-  if(tipo){var l=P.filter(function(p){return p.tipo===tipo}); return {a:'En '+TIPOS[tipo].toLowerCase()+' tenemos: '+l.map(function(p){return p.nombre}).join(', ')+'.', ex:[['#productos','Ver '+TIPOS[tipo].toLowerCase(),false,function(){fCat=null}]]}}
+  if(tipo){var l=P.filter(function(p){return p.tipo===tipo}); return {a:'En '+TIPOS[tipo].toLowerCase()+' tenemos: '+l.map(function(p){return p.nombre}).join(', ')+'.', ex:[['/productos/','Ver '+TIPOS[tipo].toLowerCase(),false,function(){fCat=null}]]}}
   var CW={industria:['industria','fabrica','planta'],construccion:['construccion','obra','constructora','pvc','economic'],mineria:['mineria','minero'],petrolera:['petrol'],logistica:['logistica','deposito','almacen'],seguridad:['seguridad privada','vigilancia','vigilador','tactico','táctico','fd']};
-  for(var ck in CW){ if(has(t,CW[ck])){ var cl=P.filter(function(p){return p.cats.indexOf(ck)>=0}); if(cl.length) return {a:'Para '+CATS[ck].toLowerCase()+' tenemos: '+cl.map(function(p){return p.nombre}).join(', ')+'.', ex:[['#productos','Ver '+CATS[ck].toLowerCase(),false,(function(k){return function(){fCat=k}})(ck)]]}; } }
-  if(has(t,['casual'])) return {a:'Para uso casual tenemos el Borceguí Todo Terreno.', ex:[['#modelo-todo-terreno','Ver Todo Terreno',false]]};
+  for(var ck in CW){ if(has(t,CW[ck])){ var cl=P.filter(function(p){return p.cats.indexOf(ck)>=0}); if(cl.length) return {a:'Para '+CATS[ck].toLowerCase()+' tenemos: '+cl.map(function(p){return p.nombre}).join(', ')+'.', ex:[['/productos/','Ver '+CATS[ck].toLowerCase(),false,(function(k){return function(){fCat=k}})(ck)]]}; } }
+  if(has(t,['casual'])) return {a:'Para uso casual tenemos el Borceguí Todo Terreno.', ex:[['/productos/todo-terreno/','Ver Todo Terreno',false]]};
   if(has(t,['distribuidor','revend','revender'])) return {a:'Fabricamos nosotros y trabajamos con distribuidores y revendedores de todo el país. Contanos tu zona y qué rubro atendés y te pasamos las condiciones.', ex:[wa('Hola, quiero ser distribuidor de ARSEG.')]};
   if(has(t,['minimo','minima','al menos','cuantos pares','pedido minimo'])) return {a:FAQ.minimo+' '+FAQ.plazos, ex:[wa('Hola, quiero hacer un pedido.')]};
   if(has(t,['plazo','demora','tarda','cuanto tiempo','cuando llega','dias de entrega','entrega'])) return {a:FAQ.plazos, ex:[wa('Hola, quiero consultar plazos de entrega.')]};
@@ -856,7 +956,7 @@ function responder(texto){
   if(has(t,['norma','iram','certific','homologa'])) return {a:FAQ.normas, ex:[wa('Hola, quiero consultar certificaciones.')]};
   if(has(t,['antimicot','forro','plantilla','hongo','interior'])) return {a:FAQ.interior, ex:[wa('Hola, quiero consultar por el calzado.')]};
   if(has(t,['punta de acero','puntera','punta de pvc','pvc'])) return {a:FAQ.puntera, ex:[wa('Hola, quiero consultar por la puntera.')]};
-  if(has(t,['suela','cuero','dielectric','antideslizante','nobuk','nobuck','flor','box'])) return {a:'La suela y el cuero dependen del modelo. Decinos cuál te interesa (por ejemplo 70-131) y te cuento.', ex:[['#productos','Ver productos',false],wa('Hola, quiero consultar características técnicas.')]};
+  if(has(t,['suela','cuero','dielectric','antideslizante','nobuk','nobuck','flor','box'])) return {a:'La suela y el cuero dependen del modelo. Decinos cuál te interesa (por ejemplo 70-131) y te cuento.', ex:[['/productos/','Ver productos',false],wa('Hola, quiero consultar características técnicas.')]};
   if(has(t,['hola','buenas','buen dia','buenos dias','buenas tardes'])) return {a:'¡Hola! Preguntame por un modelo (por ejemplo 70-131), por botines, zapatos o borceguíes, o por cotizaciones y envíos.', ex:[]};
   if(has(t,['gracias','chau','listo'])) return {a:'¡De nada! Si necesitás algo más, acá estamos.', ex:[]};
   return {a:'No estoy seguro de haberte entendido. Para darte una respuesta exacta seguimos por WhatsApp con tu consulta ya cargada.', ex:[wa('Hola, quiero consultar: '+texto)]};
@@ -885,6 +985,8 @@ document.getElementById('chatForm').addEventListener('submit',function(e){
   e.preventDefault(); var i=document.getElementById('chatInput'), t=i.value.trim(); if(!t) return; i.value=''; quickEl.style.display='none'; addMsg(t,'me');
   var r=responder(t); setTimeout(function(){addMsg(r.a,'bot',r.ex)},350);
 });
+document.getElementById('foot-links').innerHTML = P.map(function(p){return '<a href="/productos/'+p.id+'/">'+esc(p.nombre)+'</a>'}).join('');
+window.addEventListener('popstate', route);
 window.addEventListener('hashchange', route);
 route();
 
