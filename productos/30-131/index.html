@@ -130,6 +130,19 @@ section{padding:76px 0}
 .nophoto span{background:var(--white);border:2px solid var(--ink);padding:8px 16px}
 .empty{padding:30px;border:2px dashed var(--line);color:var(--steel)}
 
+/* certificados */
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.cert{border:2px solid var(--ink);background:var(--white);padding:24px;display:flex;flex-direction:column;gap:10px}
+.cert h2{font-size:30px;font-weight:800}
+.cert .meta{font-family:var(--display);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:16px;color:var(--steel)}
+.cert p{color:var(--steel);font-size:17px}
+.cert ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+.cert li a{display:inline-block;background:var(--ink);color:var(--yellow);font-family:var(--display);font-weight:700;letter-spacing:.06em;font-size:17px;padding:2px 10px}
+.cert .btn{margin-top:auto;align-self:flex-start}
+.cert-note{margin-top:28px;font-size:16px;color:var(--steel);max-width:44em}
+.cert-line{margin:0 0 18px;font-size:17px}
+.cert-line a{font-weight:700;text-decoration:underline;text-decoration-color:var(--yellow);text-decoration-thickness:3px;text-underline-offset:3px}
+
 /* ficha de producto */
 .crumbs{font-size:15px;text-transform:uppercase;letter-spacing:.08em;font-weight:600;margin-bottom:24px}
 .crumbs a{color:var(--steel)}
@@ -494,7 +507,7 @@ footer .cat-dl{font-weight:600;color:#ffd21f}
         <div><h3>Formas de pago</h3><p>Efectivo, transferencia, Mercado Pago, cheques y e-cheq.</p></div>
         <div><h3>Plazo de entrega</h3><p>Generalmente de 15 a 30 días, según el volumen.</p></div>
         <div><h3>Talles</h3><p>Del 35 al 47; los modelos de poliuretano, del 37 al 46.</p></div>
-        <div><h3>Certificación</h3><p>Todos nuestros modelos están certificados.</p></div>
+        <div><h3>Certificación</h3><p>Certificados por UL de Argentina. <a href="/certificaciones/"><u>Ver certificados</u></a>.</p></div>
       </div>
     </div>
   </section>
@@ -514,6 +527,21 @@ footer .cat-dl{font-weight:600;color:#ffd21f}
 </div>
 
 <!-- CONTACTO -->
+<div class="page" id="pg-certificados">
+  <div class="pagehead">
+    <div class="wrap">
+      <h1 class="page-title">Certificados</h1>
+      <p>Nuestro calzado de seguridad está certificado por UL de Argentina según normas IRAM e ISO. Acá podés ver y descargar cada certificado.</p>
+    </div>
+  </div>
+  <section style="padding-top:44px">
+    <div class="wrap">
+      <div class="certs" id="certs"></div>
+      <p class="cert-note">Los certificados se renuevan y amplían; si necesitás el de un modelo puntual o una copia para una licitación o auditoría, escribinos a <a href="mailto:ventas@arseg.com.ar">ventas@arseg.com.ar</a> o por WhatsApp.</p>
+    </div>
+  </section>
+</div>
+
 <div class="page" id="pg-contacto">
   <div class="contact">
     <section>
@@ -544,6 +572,7 @@ footer .cat-dl{font-weight:600;color:#ffd21f}
   </div>
   <div class="wrap foot-links">
     <nav id="foot-links" aria-label="Modelos de calzado de seguridad"></nav>
+    <a href="/certificaciones/">Certificados</a>
     <a class="cat-dl" href="catalogo-arseg.pdf" download="Catalogo-ARSEG.pdf">Descargar catálogo (PDF)</a>
   </div>
 </footer>
@@ -602,6 +631,13 @@ P.forEach(function(p){
   p.colList = CL[p.id] || (p.colores ? ['Negro','Marrón','Blanco'] : []);
   p.talles = p.id==='bota-petrolera' ? 'Poliuretano: 37 al 46 · Goma: 35 al 47' : (/^(30|31|60|70|71)-131$/.test(p.id) ? '37 al 46' : '35 al 47');
 });
+var CERTS = [
+  {n:'25AR00764.3A', titulo:'Suela de poliuretano', norma:'IRAM 3610 (4ª ed.)', fecha:'20 de octubre de 2026', file:'certificaciones/25AR00764.3A-suela-pu.pdf', modelos:['30-131','31-131','60-131','70-131','71-131','bota-petrolera'], txt:'Botines, zapatos y bota petrolera con suela de poliuretano y puntera de acero. Rigidez dieléctrica de la planta exterior (D).'},
+  {n:'25AR00764.2A', titulo:'Suela de PVC', norma:'IRAM 3610 (4ª ed.)', fecha:'4 de julio de 2025', file:'certificaciones/25AR00764.2A-suela-pvc.pdf', modelos:['10-131','11-131'], txt:'Botín 10-131 y zapato 11-131, con suela de PVC inyectada y puntera de acero. Calzado de uso general (G).'},
+  {n:'25AR00764.1', titulo:'Suela de goma', norma:'IRAM 3610 (4ª ed.)', fecha:'2 de junio de 2025', file:'certificaciones/25AR00764.1-suela-goma.pdf', modelos:['20-131'], txt:'Botines y zapatos de cuero box con suela de goma pegada y cosida y puntera de acero, en negro, marrón y blanco. Rigidez dieléctrica de la planta exterior (D).'},
+  {n:'25AR00864.1', titulo:'Botín Minero', norma:'ISO 20345:2021', fecha:'1 de agosto de 2025', file:'certificaciones/25AR00864.1-botin-minero.pdf', modelos:['minero'], txt:'Botín Minero con puntera de acero y suela de caucho. Calzado híbrido SBH con resistencia al deslizamiento SR.'}
+];
+function certDe(id){return CERTS.filter(function(c){return c.modelos.indexOf(id)>=0})[0]}
 var ECO_TXT='Línea económica: pensada para obras, constructoras y uso ocasional, no para uso intensivo o prolongado.';
 var DEST=['70-131','71-131','60-131','30-131','31-131','minero','todo-terreno','tactico','20-131','bota-petrolera'];
 P.sort(function(a,b){var i=DEST.indexOf(a.id),j=DEST.indexOf(b.id);i=i<0?99:i;j=j<0?99:j;return i-j});
@@ -662,6 +698,7 @@ function renderModelo(id){
     + '<div><h1>'+esc(p.nombre)+'</h1>'+(tags||'<div style="height:18px"></div>')
     + (p.eco?'<p class="eco-note"><b>Línea económica.</b> Pensada para obras, constructoras y uso ocasional; no para uso intensivo o prolongado.</p>':'')
     + specsHtml(p)
+    + (certDe(p.id)?'<p class="cert-line">Certificado: '+esc(certDe(p.id).norma)+', UL de Argentina. <a href="/certificaciones/">Ver certificados</a></p>':'')
     + '<p>Fabricado por ARSEG. Consultanos talles, colores y disponibilidad, y te pasamos la cotización por cantidad.</p>'
     + '<div class="cta"><a class="btn primary" href="/cotizacion/?modelo='+p.id+'">Cotizar este modelo</a><a class="btn outline" href="'+WA+'?text='+msg+'" rel="noopener">Consultar por WhatsApp</a></div></div></div>' + more;
 }
@@ -781,12 +818,13 @@ function parsePath(p){
   if((m=p.match(/^\/productos\/([\w-]+)\/?$/))) return {page:'modelo', id:m[1]};
   if(/^\/cotizacion\/?$/.test(p)) return {page:'cotizacion'};
   if(/^\/contacto\/?$/.test(p)) return {page:'contacto'};
+  if(/^\/certific(?:ados|aciones)\/?$/.test(p)) return {page:'certificados'};
   return null;
 }
 function legacyHash(h){
   if(h.indexOf('modelo-')===0) return '/productos/'+h.slice(7)+'/';
   if(h.indexOf('cotizar-')===0) return '/cotizacion/?modelo='+h.slice(8);
-  return {inicio:'/', productos:'/productos/', cotizacion:'/cotizacion/', mayoristas:'/cotizacion/', cotizar:'/cotizacion/', contacto:'/contacto/'}[h] || null;
+  return {inicio:'/', productos:'/productos/', cotizacion:'/cotizacion/', mayoristas:'/cotizacion/', cotizar:'/cotizacion/', contacto:'/contacto/', certificados:'/certificaciones/', certificaciones:'/certificaciones/'}[h] || null;
 }
 function setMeta(sel, attr, val, mk){
   var el = document.head.querySelector(sel);
@@ -817,6 +855,9 @@ function seo(r, p){
   } else if(r.page==='cotizacion'){
     title = 'Pedí tu cotización por cantidad | ARSEG calzado de seguridad';
     desc = 'Armá tu cotización de calzado de seguridad ARSEG por cantidad: elegí modelos, talles y colores y te respondemos por WhatsApp o mail.';
+  } else if(r.page==='certificados'){
+    title = 'Certificados de calzado de seguridad IRAM e ISO | ARSEG';
+    desc = 'Certificados de UL de Argentina del calzado de seguridad ARSEG: normas IRAM 3610 e ISO 20345, con suela de poliuretano, PVC y goma. Descargalos en PDF.';
   } else if(r.page==='contacto'){
     title = 'Contacto | ARSEG calzado de seguridad';
     desc = 'Contactá a ARSEG: WhatsApp 11-5385-8131, ventas@arseg.com.ar e Instagram @arsegcalzados. Fabricamos en San Martín, Buenos Aires.';
@@ -836,9 +877,16 @@ function seo(r, p){
   var old = document.getElementById('ld'); if(old) old.remove();
   if(ld){ var sc = document.createElement('script'); sc.type='application/ld+json'; sc.id='ld'; sc.textContent = JSON.stringify(ld); document.head.appendChild(sc); }
 }
+function renderCerts(){
+  document.getElementById('certs').innerHTML = CERTS.map(function(c){
+    var mods = c.modelos.map(function(id){var p=pById(id); return p?'<li><a href="/productos/'+id+'/">'+esc(p.nombre)+'</a></li>':''}).join('');
+    return '<article class="cert"><span class="meta">'+esc(c.norma)+' · UL de Argentina</span><h2>'+esc(c.titulo)+'</h2><p>'+esc(c.txt)+'</p>'+(mods?'<ul>'+mods+'</ul>':'')+'<p class="meta">Certificado '+esc(c.n)+' · '+esc(c.fecha)+'</p><a class="btn outline" href="'+c.file+'" download>Descargar certificado (PDF)</a></article>';
+  }).join('');
+}
 function route(){
   var hh = location.hash.slice(1);
   if(hh){ var lp = legacyHash(hh); if(lp) history.replaceState(null,'',lp); }
+  if(/^\/certificados\/?$/.test(location.pathname)) history.replaceState(null,'','/certificaciones/');
   var r = parsePath(location.pathname), p = null;
   if(!r){
     var m = location.pathname.match(/(\d{2}-\d{3})/);
@@ -850,6 +898,7 @@ function route(){
   if(page==='modelo'){ p = pById(r.id); renderModelo(r.id); }
   else if(page==='cotizacion'){ cotPre(new URLSearchParams(location.search).get('modelo')||''); }
   else if(page==='productos'){ renderProductos(); }
+  else if(page==='certificados'){ renderCerts(); }
   seo(r, p);
   document.querySelectorAll('.page').forEach(function(el){el.classList.toggle('on', el.id==='pg-'+page)});
   var navKey = page==='modelo' ? 'productos' : page;
@@ -906,7 +955,7 @@ var FAQ = {
   talles:'Trabajamos del 35 al 47. Los modelos con suela de poliuretano van del 37 al 46. Consultanos el que necesitás y te confirmamos.',
   interior:'Todos nuestros calzados tienen forro interior y plantilla antimicóticos.',
   puntera:'Todos nuestros calzados pueden salir con puntera de acero o de PVC.',
-  normas:'Todos nuestros modelos están certificados. Si necesitás el certificado de un modelo puntual, pedínoslo.'
+  normas:'Tenemos certificados de UL de Argentina según IRAM 3610 e ISO 20345; podés verlos y descargarlos en la sección Certificados. Si necesitás el de un modelo puntual, pedínoslo.'
 };
 function norm(t){return t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
 function has(t,words){return words.some(function(w){return t.indexOf(w)>=0})}

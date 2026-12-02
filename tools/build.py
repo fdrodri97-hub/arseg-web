@@ -27,7 +27,7 @@ with sync_playwright() as p:
     # el index.html de la raiz se usa para cargar los datos
     pg.goto(base + '/')
     ids = pg.evaluate('P.map(function(x){return x.id})')
-    paths = ['/', '/productos/', '/cotizacion/', '/contacto/'] + ['/productos/%s/' % i for i in ids]
+    paths = ['/', '/productos/', '/cotizacion/', '/contacto/', '/certificaciones/'] + ['/productos/%s/' % i for i in ids]
     out = {}
     for path in paths:
         pg.goto(base + path)
