@@ -472,7 +472,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <div class="wrap">
       <div class="sec-head"><h2>Condiciones de compra</h2></div>
       <div class="who">
-        <div><h3>Compra mínima</h3><p>30 pares.</p></div>
         <div><h3>Formas de pago</h3><p>Efectivo, transferencia, Mercado Pago, cheques y e-cheq.</p></div>
         <div><h3>Plazo de entrega</h3><p>Generalmente de 15 a 30 días, según el volumen.</p></div>
         <div><h3>Talles</h3><p>Del 35 al 47; los modelos de poliuretano, del 37 al 46.</p></div>
@@ -787,7 +786,7 @@ document.addEventListener('click', function(e){
 
 /* Chat guiado. Responde con textos fijos y deriva a WhatsApp. Para sumar una opción: agregar una línea en OPCIONES. */
 var OPCIONES = [
-  {q:'Quiero cotizar por cantidad', a:'Con gusto. La compra mínima es de 30 pares. Para pasarte precio necesitamos el modelo, los talles y la cantidad aproximada. Escribinos por WhatsApp y te respondemos con la cotización.', wa:'Hola, quiero cotizar calzado por cantidad.'},
+  {q:'Quiero cotizar por cantidad', a:'Con gusto. Para pasarte precio necesitamos el modelo, los talles y la cantidad aproximada. Escribinos por WhatsApp y te respondemos con la cotización.', wa:'Hola, quiero cotizar calzado por cantidad.'},
   {q:'Consultar un modelo', a:'Mirá los modelos en la sección Productos. Cada ficha tiene un botón para consultar ese modelo puntual, o contanos acá cuál te interesa.', wa:'Hola, quiero consultar por un modelo de calzado.', link:['#productos','Ver productos']},
   {q:'Quiero ser distribuidor', a:'Fabricamos nosotros y trabajamos con distribuidores y revendedores de todo el país. Contanos tu zona y qué rubro atendés y te pasamos las condiciones.', wa:'Hola, quiero ser distribuidor de ARSEG.'},
   {q:'Hablar por WhatsApp', a:'Perfecto, seguimos por WhatsApp.', wa:'Hola, quiero hacer una consulta.'}
@@ -798,7 +797,7 @@ var FAQ = {
   envios:'Enviamos a todo el país y coordinamos el envío con vos.',
   ubicacion:'Fabricamos en San Martín, Buenos Aires.',
   contacto:'Podés escribirnos por WhatsApp o llamar al 11-5385-8131, mandar un mail a ventas@arseg.com.ar o seguirnos en Instagram: @arsegcalzados.',
-  minimo:'La compra mínima es de 30 pares.',
+  minimo:'Decinos qué cantidad necesitás y te pasamos la cotización.',
   pago:'Aceptamos efectivo, transferencia, Mercado Pago, cheques y e-cheq.',
   plazos:'El plazo de entrega depende del volumen, pero generalmente es de 15 a 30 días.',
   talles:'Trabajamos del 35 al 47. Los modelos con suela de poliuretano van del 37 al 46. Consultanos el que necesitás y te confirmamos.',
@@ -837,7 +836,7 @@ function modelosEn(t){
 function responder(texto){
   var t=norm(texto), wa=function(x){return [waLink(x),'Seguir por WhatsApp',true]};
   var ms=modelosEn(t);
-  if(ms.length===1){var p=ms[0]; var extra = (has(t,['color','negro','marron','blanco']) && /-131$/.test(p.id)) ? ' El código -131 es el modelo en negro. Si lo necesitás en marrón o blanco, consultanos.' : ''; var pr = has(t,['precio','cuanto','sale','vale','cotiz','mayor']) ? ' El precio depende de la cantidad (compra mínima 30 pares): pedinos la cotización por WhatsApp.' : ''; return {a:resumen(p)+extra+pr, ex:ficha(p).concat([wa('Hola, quiero consultar por el modelo '+p.nombre+'.')])}}
+  if(ms.length===1){var p=ms[0]; var extra = (has(t,['color','negro','marron','blanco']) && /-131$/.test(p.id)) ? ' El código -131 es el modelo en negro. Si lo necesitás en marrón o blanco, consultanos.' : ''; var pr = has(t,['precio','cuanto','sale','vale','cotiz','mayor']) ? ' El precio depende de la cantidad: pedinos la cotización por WhatsApp.' : ''; return {a:resumen(p)+extra+pr, ex:ficha(p).concat([wa('Hola, quiero consultar por el modelo '+p.nombre+'.')])}}
   if(ms.length>1){return {a:'Encontré estos modelos: '+ms.map(function(p){return p.nombre}).join(', ')+'. Entrá a Productos para verlos o decime cuál te interesa.', ex:[['#productos','Ver productos',false,function(){fCat=null}]]}}
   var tipo = has(t,['botin']) ? 'botin' : has(t,['zapato']) ? 'zapato' : has(t,['borcegui']) ? 'borceguí' : null;
   if(tipo){var l=P.filter(function(p){return p.tipo===tipo}); return {a:'En '+TIPOS[tipo].toLowerCase()+' tenemos: '+l.map(function(p){return p.nombre}).join(', ')+'.', ex:[['#productos','Ver '+TIPOS[tipo].toLowerCase(),false,function(){fCat=null}]]}}
@@ -847,7 +846,7 @@ function responder(texto){
   if(has(t,['distribuidor','revend','revender'])) return {a:'Fabricamos nosotros y trabajamos con distribuidores y revendedores de todo el país. Contanos tu zona y qué rubro atendés y te pasamos las condiciones.', ex:[wa('Hola, quiero ser distribuidor de ARSEG.')]};
   if(has(t,['minimo','minima','al menos','cuantos pares','pedido minimo'])) return {a:FAQ.minimo+' '+FAQ.plazos, ex:[wa('Hola, quiero hacer un pedido.')]};
   if(has(t,['plazo','demora','tarda','cuanto tiempo','cuando llega','dias de entrega','entrega'])) return {a:FAQ.plazos, ex:[wa('Hola, quiero consultar plazos de entrega.')]};
-  if(has(t,['precio','cuanto','cotiz','mayor','cantidad','presupuesto','vale','sale'])) return {a:'Trabajamos con precios por cantidad, con compra mínima de 30 pares. Pasanos modelo, talles y cantidad aproximada y te enviamos la cotización por WhatsApp.', ex:[wa('Hola, quiero cotizar calzado por cantidad.')]};
+  if(has(t,['precio','cuanto','cotiz','mayor','cantidad','presupuesto','vale','sale'])) return {a:'Trabajamos con precios por cantidad, Pasanos modelo, talles y cantidad aproximada y te enviamos la cotización por WhatsApp.', ex:[wa('Hola, quiero cotizar calzado por cantidad.')]};
   if(has(t,['color','negro','marron','blanco'])) return {a:'Los modelos que mostramos son los negros. Algunos los hacemos también en marrón y blanco: consultanos por el que necesitás.', ex:[wa('Hola, quiero consultar por colores de calzado.')]};
   if(has(t,['talle','numero','medida','curva'])) return {a:FAQ.talles||'Para ver talles disponibles de cada modelo, escribinos y te confirmamos.', ex:[wa('Hola, quiero consultar talles disponibles.')]};
   if(has(t,['envio','envia','despacho','mandan','provincia'])) return {a:FAQ.envios, ex:[wa('Hola, quiero consultar por envíos.')]};
